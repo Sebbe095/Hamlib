@@ -5236,7 +5236,7 @@ int kenwood_get_dcd(RIG *rig, vfo_t vfo, dcd_t *dcd)
     }
 
     if (RIG_IS_TS480 || RIG_IS_TS590S || RIG_IS_TS590SG || RIG_IS_TS990S
-            || RIG_IS_TS2000)
+            || RIG_IS_TS2000 || RIG_IS_LAB599)
     {
         expected = 4;
     }

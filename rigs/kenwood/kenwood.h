@@ -114,6 +114,7 @@ extern struct confparams kenwood_cfg_params[];
 #define RIG_IS_THETIS    (rig->caps->rig_model == RIG_MODEL_THETIS)
 #define RIG_IS_MALACHITE (rig->caps->rig_model == RIG_MODEL_MALACHITE)
 #define RIG_IS_QRPLABS   (rig->caps->rig_model == RIG_MODEL_QRPLABS)
+#define RIG_IS_LAB599    (rig->caps->rig_model == RIG_MODEL_LAB599_TX500)
 
 struct kenwood_filter_width
 {
