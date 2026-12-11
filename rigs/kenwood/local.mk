@@ -25,7 +25,8 @@ rigs_kenwood_sources = \
 	rigs/kenwood/elecraft.h rigs/kenwood/transfox.c rigs/kenwood/flex.c \
 	rigs/kenwood/flex.h rigs/kenwood/level_gran_kenwood.h \
 	rigs/kenwood/level_gran_elecraft.h rigs/kenwood/hamgeek.c \
-	rigs/kenwood/hamgeek.h
+	rigs/kenwood/hamgeek.h rigs/kenwood/lab599.c rigs/kenwood/lab599.h \
+	rigs/kenwood/level_gran_lab599.h
 
 noinst_LTLIBRARIES += rigs/kenwood/libhamlib-kenwood.la
 rigs_kenwood_libhamlib_kenwood_la_SOURCES = \
