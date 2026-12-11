@@ -963,6 +963,13 @@ int lab599_set_vfo(RIG *rig, vfo_t vfo)
         RETURNFUNC(-RIG_EINVAL)
     }
 
+    if (rig->caps->rig_model == RIG_MODEL_LAB599_TX500MP && vfo == RIG_VFO_B)
+    {
+        rig_debug(RIG_DEBUG_ERR, "%s: unsupported vfo '%u' for rig '%u'\n",
+            __func__, vfo, rig->caps->rig_model);
+        RETURNFUNC(-RIG_EINVAL)
+    }
+
     retval = lab599_read_routing(rig, &rx, &split, &tx);
 
     if (retval != RIG_OK)

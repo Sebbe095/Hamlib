@@ -117,7 +117,8 @@ extern struct confparams kenwood_cfg_params[];
 #define RIG_IS_THETIS    (rig->caps->rig_model == RIG_MODEL_THETIS)
 #define RIG_IS_MALACHITE (rig->caps->rig_model == RIG_MODEL_MALACHITE)
 #define RIG_IS_QRPLABS   (rig->caps->rig_model == RIG_MODEL_QRPLABS)
-#define RIG_IS_LAB599    (rig->caps->rig_model == RIG_MODEL_LAB599_TX500)
+#define RIG_IS_LAB599    (rig->caps->rig_model == RIG_MODEL_LAB599_TX500 \
+    || rig->caps->rig_model == RIG_MODEL_LAB599_TX500MP)
 
 struct kenwood_filter_width
 {
@@ -357,6 +358,7 @@ extern struct rig_caps ts890s_caps;
 extern struct rig_caps pt8000a_caps;
 extern struct rig_caps malachite_caps;
 extern struct rig_caps tx500_caps;
+extern struct rig_caps tx500mp_caps;
 extern struct rig_caps sdruno_caps;
 /* Shared QRP Labs helpers implemented in qmx.c. */
 int qrplabs_open(RIG *rig);
